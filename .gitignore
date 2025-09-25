@@ -1,0 +1,7 @@
+# Ignore all video/audio/chunk output
+*.mp3
+*.mkv
+*.mp4
+chunks/
+censored_chunks/
+output/
